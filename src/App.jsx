@@ -1,13 +1,13 @@
-import { useState } from 'react'
-import './App.css'
+import Navbar from "./components/Navbar";
+import ItemListContainer from "./components/ItemListContainer";
 
 function App() {
   return (
-    <div>
-      <h1>Manada Pet-Shop</h1>
-    </div>
-  
+    <>
+    <Navbar />
+    <ItemListContainer greeting="¡Bienvenidos a Manada Pet Shop, tu tienda para perros y gatos!" />
+    </>
   )
 }
 
-export default App
+export default App;

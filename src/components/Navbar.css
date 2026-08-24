@@ -1,0 +1,38 @@
+.barra-navegacion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: #FBF2EA;
+  color: #3D2B1F;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #3D2B1F;
+}
+
+.lista-categorias {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lista-categorias li {
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.widget-carrito {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  background-color: #C8674B;
+  color: #FFFFFF;
+  padding: 0.4rem 0.8rem;
+  border-radius: 1rem;
+  font-size: 1rem;
+}
