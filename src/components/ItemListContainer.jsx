@@ -1,6 +1,8 @@
+import { use, useState } from "react";
 import "./ItemListContainer.css";
 
-function ItemListContainer ({ greeting}) {
+const ItemListContainer = ({ greeting}) => {
+    const [items, setItems] = useState([]);   
     return (
         <main className="contenedor-principal">
             <h1>{greeting}</h1>
