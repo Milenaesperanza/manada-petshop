@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { getProducts } from "../data/products";
+import ItemList from "./ItemList";
 import "./ItemListContainer.css";
 
 const ItemListContainer = ({ greeting}) => {
@@ -17,6 +18,7 @@ const ItemListContainer = ({ greeting}) => {
     return (
         <main className="contenedor-principal">
             <h1>{greeting}</h1>
+            <ItemList items={items} />
         </main>
     );
 }
