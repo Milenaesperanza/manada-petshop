@@ -63,3 +63,11 @@ const products = [
         image: "./assets/products/varita.png",
     },
 ];
+
+export const getProducts = () => {
+    return new Promise((resolve) => {
+        setTimeout(() => {
+            resolver(products);
+        }, 2000);
+    });
+};
