@@ -1,21 +1,31 @@
+import alimentoPerro from "../assets/products/alimento-perro.png";
+import alimentoGato from "../assets/products/alimento-gato.png";
+import camita from "../assets/products/camita.png";
+import correa from "../assets/products/correa.png";
+import litera from "../assets/products/litera.png";
+import pelota from "../assets/products/pelota.png";
+import rascador from "../assets/products/rascador.png";
+import snacks from "../assets/products/snacks.png";
+import varita from "../assets/products/varita.png";
+
 const products = [
   {
     id: 1,
-    title: "Alimento Balanceado Perro Adulto",
+    title: "Alimento Balanceado para Perro Adulto",
     description: "Croquetas premium para perros adultos, ricas en proteínas.",
     categoria: "perro",
     stock: 10,
-    price: 15000,
-    image: "/products/alimento-perro.png",
+    price: 17900,
+    image: alimentoPerro,
   },
   {
     id: 2,
-    title: "Alimento Balanceado Gato Adulto",
+    title: "Alimento Balanceado para Gato Adulto",
     description: "Croquetas premium para gatos adultos, con omega 3 y 6.",
     categoria: "gato",
     stock: 15,
-    price: 13500,
-    image: "/products/alimento-gato.png",
+    price: 15800,
+    image: alimentoGato,
   },
   {
     id: 3,
@@ -23,8 +33,8 @@ const products = [
     description: "Correa resistente con detalles reflectantes para paseos nocturnos.",
     categoria: "perro",
     stock: 4,
-    price: 8000,
-    image: "/products/correa.png",
+    price: 9500,
+    image: correa,
   },
   {
     id: 4,
@@ -33,7 +43,7 @@ const products = [
     categoria: "gato",
     stock: 6,
     price: 12000,
-    image: "/products/rascador.png",
+    image: rascador,
   },
   {
     id: 5,
@@ -42,7 +52,7 @@ const products = [
     categoria: "perro",
     stock: 2,
     price: 20000,
-    image: "/products/camita.png",
+    image: camita,
   },
   {
     id: 6,
@@ -50,8 +60,8 @@ const products = [
     description: "Pelota resistente a mordidas, ideal para juegos de buscar.",
     categoria: "perro",
     stock: 7,
-    price: 5500,
-    image: "/products/pelota.png",
+    price: 4500,
+    image: pelota,
   },
   {
     id: 7,
@@ -60,25 +70,25 @@ const products = [
     categoria: "gato",
     stock: 3,
     price: 18000,
-    image: "/products/litera.png",
+    image: litera,
   },
   {
     id: 8,
-    title: "Snacks Dentales para Perro",
+    title: "Snacks para Perro",
     description: "Premios que ayudan a cuidar la higiene bucal mientras juegan.",
     categoria: "perro",
     stock: 4,
     price: 6500,
-    image: "/products/snacks.png",
+    image: snacks,
   },
   {
     id: 9,
-    title: "Juguete Interactivo para Gato",
+    title: "Juguete Varita para Gato",
     description: "Varita con plumas para estimular el instinto de caza.",
     categoria: "gato",
     stock: 1,
     price: 7200,
-    image: "/products/varita.png",
+    image: varita,
   },
 ];
 
